@@ -14,7 +14,6 @@ Minha base em **.NET, Node.js, microsserviços e cloud** é o que faz a IA funci
 | [**gemini-live-voice**](https://github.com/mayconlemosCloud/gemini-live-voice) | Tradutor de reuniões **voz-a-voz em tempo real** (Teams, Meet, Zoom), sem transcrever no meio | Gemini Live API · C# · WPF · áudio em tempo real |
 | [**Deep Finance**](https://github.com/mayconlemosCloud/NestJS-kafka-MicroService-AI-Deep-Finance) | Análise de **fraude em tempo real** com agentes que conversam por eventos | Gemini · NestJS · Kafka · WebSocket · Docker |
 | [**leiloes**](https://github.com/mayconlemosCloud/leiloes) | Painel de leilões de veículos: lê a live com **OCR**, cruza com a FIPE e analisa lotes com IA | Python · OCR (PaddleOCR) · LLMs · Django |
-| [**Tradução Real-Time**](https://github.com/mayconlemosCloud/Traducao-RealTime-.NET8-AzureAi-Gemini-OpenAI) | Tradução em tempo real comparando provedores de IA | .NET 8 · Azure AI · Gemini · OpenAI |
 
 ---
 
