@@ -10,10 +10,10 @@ Minha base em **.NET, Node.js, microsserviços e cloud** é o que faz a IA funci
 
 | Projeto | O que faz | IA / Stack |
 |---|---|---|
-| [**leiloes**](https://github.com/mayconlemosCloud/leiloes) | Painel de leilões de veículos: lê a live com **OCR**, cruza com a FIPE e analisa lotes com IA | Python · OCR (PaddleOCR) · LLMs · Django |
-| [**gemini-live-voice**](https://github.com/mayconlemosCloud/gemini-live-voice) | Tradutor de reuniões **voz-a-voz em tempo real** (Teams, Meet, Zoom), sem transcrever no meio | Gemini Live API · C# · WPF · áudio em tempo real |
-| [**ai-review-pipe**](https://github.com/mayconlemosCloud/ai-review-pipe) | Review automático de PR/MR com IA, reutilizável em qualquer repositório (GitHub e GitLab) | Claude Code · Python · GitHub Actions · GitLab CI |
-| [**Deep Finance**](https://github.com/mayconlemosCloud/NestJS-kafka-MicroService-AI-Deep-Finance) | Análise de **fraude em tempo real** com agentes que conversam por eventos | Gemini · NestJS · Kafka · WebSocket · Docker |
+| [**lemos-ai-leiloes-veiculos**](https://github.com/mayconlemosCloud/lemos-ai-leiloes-veiculos) | Painel de leilões de veículos: lê a live com **OCR**, cruza com a FIPE e analisa lotes com IA | Python · OCR (PaddleOCR) · LLMs · Django |
+| [**lemos-ai-live-translator**](https://github.com/mayconlemosCloud/lemos-ai-live-translator) | Tradutor de reuniões **voz-a-voz em tempo real** (Teams, Meet, Zoom), sem transcrever no meio | Gemini Live API · C# · WPF · áudio em tempo real |
+| [**lemos-ai-review-pipe**](https://github.com/mayconlemosCloud/lemos-ai-review-pipe) | Review automático de PR/MR com IA, reutilizável em qualquer repositório (GitHub e GitLab) | Claude Code · Python · GitHub Actions · GitLab CI |
+| [**lemos-ai-fraud-detection**](https://github.com/mayconlemosCloud/lemos-ai-fraud-detection) | Análise de **fraude em tempo real** com agentes que conversam por eventos | Gemini · NestJS · Kafka · WebSocket · Docker |
 
 ---
 
