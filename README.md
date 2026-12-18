@@ -1,65 +1,52 @@
-# Maycon Lemos - Senior Full Stack Engineer 👨‍💻
+# Maycon Lemos — AI Engineer · Senior Software Engineer 🤖
 
-Engenheiro de Software Sênior com mais de 10 anos de experiência no desenvolvimento de aplicações web escaláveis, sistemas distribuídos e soluções em cloud. Especialista em .NET, Node.js e React, com forte atuação em arquitetura de microsserviços, microfrontends e integração de sistemas complexos.
+Engenheiro de Software Sênior com **mais de 10 anos** construindo sistemas distribuídos, e hoje focado em **levar IA para produção**: LLMs integrados a produtos reais, com arquitetura pensada em **latência, custo e qualidade de resposta**, não só em prompt.
 
-Atuo na modernização de sistemas legados para arquiteturas modernas, com foco em escalabilidade, resiliência e alta performance. Também possuo experiência prática na integração de Inteligência Artificial em produtos reais, considerando arquitetura, latência, custo e qualidade de resposta.
-
----
-
-## 💡 Habilidades e Tecnologias
-
-### 🔹 Linguagens & Frameworks
-- .NET (Core / .NET 8), C#
-- Node.js (NestJS, Express)
-- React, Next.js, TypeScript, JavaScript
-
-### 🏗 Arquitetura & Engenharia
-- Microsserviços e Sistemas Distribuídos  
-- Microfrontends (Module Federation)  
-- Clean Architecture, DDD e Design Patterns  
-- APIs REST e comunicação assíncrona  
-
-### ☁️ Cloud & DevOps
-- AWS (Lambda, EC2, S3) e Azure  
-- Docker, Docker Compose  
-- Terraform  
-- CI/CD (GitHub Actions)  
-
-### 🗄 Banco de Dados
-- PostgreSQL, SQL Server, MySQL  
-- MongoDB  
-
-### 📊 Observabilidade & Mensageria
-- Kafka, RabbitMQ  
-- Kibana, Datadog  
-
-### 🤖 Inteligência Artificial
-- Integração com LLMs (OpenAI, Azure AI, Gemini)  
-- Arquitetura de aplicações com IA (latência, custo, qualidade)
+Minha base em **.NET, Node.js, microsserviços e cloud** é o que faz a IA funcionar de verdade: filas, eventos, observabilidade e escala por trás de cada chamada ao modelo.
 
 ---
 
-## 🚀 Destaques Profissionais
+## 🧠 O que eu construo com IA
 
-- Liderança na implementação de arquitetura de **microsserviços** em ambientes financeiros de alta escala  
-- Construção de **microfrontends** com deploy independente, acelerando entregas entre squads  
-- Modernização de sistemas legados (Angular → arquitetura moderna)  
-- Implementação de pipelines CI/CD e observabilidade em ambientes distribuídos  
-- Experiência em sistemas críticos nos setores **financeiro e saúde**  
-- Atuação prática com **IA aplicada a produtos**, indo além de prompts  
+| Projeto | O que faz | IA / Stack |
+|---|---|---|
+| [**ai-review-pipe**](https://github.com/mayconlemosCloud/ai-review-pipe) | Review automático de PR/MR com IA, reutilizável em qualquer repositório (GitHub e GitLab) | Claude Code · Python · GitHub Actions · GitLab CI |
+| [**gemini-live-voice**](https://github.com/mayconlemosCloud/gemini-live-voice) | Tradutor de reuniões **voz-a-voz em tempo real** (Teams, Meet, Zoom), sem transcrever no meio | Gemini Live API · C# · WPF · áudio em tempo real |
+| [**Deep Finance**](https://github.com/mayconlemosCloud/NestJS-kafka-MicroService-AI-Deep-Finance) | Análise de **fraude em tempo real** com agentes que conversam por eventos | Gemini · NestJS · Kafka · WebSocket · Docker |
+| [**leiloes**](https://github.com/mayconlemosCloud/leiloes) | Painel de leilões de veículos: lê a live com **OCR**, cruza com a FIPE e analisa lotes com IA | Python · OCR (PaddleOCR) · LLMs · Django |
+| [**Tradução Real-Time**](https://github.com/mayconlemosCloud/Traducao-RealTime-.NET8-AzureAi-Gemini-OpenAI) | Tradução em tempo real comparando provedores de IA | .NET 8 · Azure AI · Gemini · OpenAI |
 
 ---
 
-## 🧠 Filosofia de Engenharia
+## 🤖 IA aplicada
 
-- Código limpo, escalável e orientado à manutenção  
-- Decisões técnicas guiadas por impacto real (custo, performance, escala)  
-- Evolução contínua com foco em novas tecnologias  
-- Colaboração entre times e compartilhamento de conhecimento  
+- **LLMs:** Claude (Anthropic), Gemini, OpenAI, Azure AI
+- **Tempo real:** Live APIs de voz, streaming, WebSocket
+- **Agentes e automação:** agentes orientados a eventos, IA em pipelines de CI/CD
+- **Visão:** OCR (PaddleOCR, Tesseract.js) em vídeo e no navegador
+- **Produção:** controle de custo por chamada, latência, fallback entre provedores, cache
+
+## 🏗 Engenharia que sustenta a IA
+
+- **Back-end:** .NET 8 / C#, Node.js (NestJS, Express), Python
+- **Front-end:** React, Next.js, TypeScript, microfrontends (Module Federation)
+- **Arquitetura:** microsserviços, DDD, Clean Architecture, eventos (Kafka, RabbitMQ)
+- **Cloud & DevOps:** AWS (ECS, Lambda, S3), Azure, Docker, Terraform, GitHub Actions
+- **Dados & observabilidade:** PostgreSQL, SQL Server, MongoDB, Datadog, Kibana
+
+---
+
+## 🚀 Trajetória
+
+- Arquitetura de **microsserviços** em ambientes financeiros de alta escala
+- **Microfrontends** com deploy independente entre squads
+- Modernização de sistemas legados para arquiteturas modernas
+- Sistemas críticos nos setores **financeiro e saúde**
+- **IA integrada a produtos reais**, do protótipo à produção
 
 ---
 
 ## 📬 Contato
 
-- LinkedIn: https://www.linkedin.com/in/mayconlemostech  
-- GitHub: https://github.com/mayconlemosCloud  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayconlemostech)
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://mayconlemoscloud.github.io)
